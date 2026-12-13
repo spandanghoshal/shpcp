@@ -1,4 +1,6 @@
-# shpcp: change-point detection with the shortest Hamiltonian path
+# shpcp <img src="man/figures/logo.png" align="right" height="145" alt="shpcp logo" />
+
+**Change-point detection with the shortest Hamiltonian path**
 
 `shpcp` finds changes in the distribution of a sequence of observations, in any dimension,
 including dimensions far larger than the sample size. It implements the method of
