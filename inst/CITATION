@@ -1,0 +1,11 @@
+bibentry(
+  bibtype = "Misc",
+  title   = "Change-Point Detection with the Shortest {H}amiltonian Path: Exact Inference and Optimal Localisation in Any Dimension",
+  author  = c(person("Spandan", "Ghoshal"), person("Trisha", "Dawn"),
+              person("Angshuman", "Roy"), person(c("Anil", "K."), "Ghosh")),
+  year    = "2026",
+  note    = "arXiv preprint",
+  textVersion = paste("Ghoshal, S., Dawn, T., Roy, A. and Ghosh, A. K. (2026).",
+                      "Change-point detection with the shortest Hamiltonian path:",
+                      "exact inference and optimal localisation in any dimension. arXiv preprint.")
+)

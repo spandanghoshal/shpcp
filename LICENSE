@@ -1,0 +1,38 @@
+shpcp: Change-Point Detection with the Shortest Hamiltonian Path
+Copyright (c) 2026 Spandan Ghoshal, Trisha Dawn, Angshuman Roy and Anil K. Ghosh.
+All rights reserved.
+
+Authors
+  Spandan Ghoshal  (maintainer) - Theoretical Statistics and Mathematics Unit, Indian Statistical Institute, Kolkata, India
+  Trisha Dawn                   - University of California, Santa Cruz, USA
+  Angshuman Roy                 - Indian Institute of Technology Tirupati, India
+                                  (Kruskal-type path code, from the HDCPA package)
+  Anil K. Ghosh                 - Theoretical Statistics and Mathematics Unit, Indian Statistical Institute, Kolkata, India
+
+ACADEMIC USE LICENCE
+
+1. Permission is granted, free of charge, to any person to download, install and run
+   this software for non-commercial research, teaching and personal study.
+
+2. Any publication, presentation or software that uses results obtained with this
+   software must cite:
+     Ghoshal, S., Dawn, T., Roy, A. and Ghosh, A. K. (2026). Change-point detection with
+     the shortest Hamiltonian path: exact inference and optimal localisation in any
+     dimension. arXiv preprint.
+
+3. Without the prior written permission of the copyright holders, no person may
+   (a) copy, redistribute, sublicense or publish the software or any part of its source
+       code, in original or modified form, except for the copy obtained from the official
+       repository https://github.com/spandanghoshal/shpcp for the uses in clause 1;
+   (b) modify the software or incorporate any part of it into other software;
+   (c) use the software or any part of it for commercial purposes.
+
+4. This notice must be kept in every copy of the software.
+
+5. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+   HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+For permissions, contact the maintainer (see DESCRIPTION).

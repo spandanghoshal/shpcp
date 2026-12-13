@@ -1,0 +1,32 @@
+Package: shpcp
+Type: Package
+Title: Change-Point Detection with the Shortest Hamiltonian Path
+Version: 0.1.0
+Authors@R: c(
+    person("Spandan", "Ghoshal", email = "ghoshalspandan@gmail.com", role = c("aut", "cre", "cph"),
+           comment = "Indian Statistical Institute, Kolkata"),
+    person("Trisha", "Dawn", role = c("aut", "cph"),
+           comment = "University of California, Santa Cruz"),
+    person("Angshuman", "Roy", role = c("aut", "cph"),
+           comment = "Indian Institute of Technology Tirupati; Kruskal-type path code, from the HDCPA package"),
+    person(c("Anil", "K."), "Ghosh", role = c("aut", "cph"),
+           comment = "Indian Statistical Institute, Kolkata"))
+Description: Detects and locates changes in the distribution of a sequence of
+    observations in any dimension, including dimensions far larger than the sample size.
+    The observations are joined by a shortest Hamiltonian path built from their pairwise
+    distances, and a change shows up as a split that the path rarely crosses. Because the
+    path is a line, the null distribution of the scan depends only on the sample size:
+    p-values are exact without permuting the data, and the change-point has a confidence
+    set with exact coverage. One function, shpcp(), covers a single change-point, several
+    change-points (wild and plain binary segmentation), several distances and serially
+    dependent data (the interlaced scan).
+URL: https://github.com/spandanghoshal/shpcp
+BugReports: https://github.com/spandanghoshal/shpcp/issues
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: Rcpp (>= 1.0.0), stats, graphics, grDevices
+LinkingTo: Rcpp
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
